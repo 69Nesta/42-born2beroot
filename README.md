@@ -53,6 +53,7 @@ The project compares various approaches to system security and configuration, he
 - **PHP** for server-side scripting and web development
 - **LiteSpeed** as a high-performance web server
 - **Docker** to run container applications (more secure and used a lot in production).
+- **Grafana** is the open source analytics & monitoring solution for every database.
 
 ## Comparisons
 

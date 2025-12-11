@@ -113,8 +113,9 @@ ssh rpetit@localhost -p 4242
 
 ## Resources
 - Personal testing conducted on my own servers before this project.
-- The Born2BeRoot guide, specifically for sudo configuration
+- The [Born2BeRoot guide](https://noreply.gitbook.io/born2beroot/virtual-machine-setup/sudo-policies), specifically for sudo configuration
 - Various online documentation and forum discussions
-- [Docker documentation](https://docs.docker.com/engine/install/debian/).
+- [Docker documentation](https://docs.docker.com/engine/install/debian/)
+- [Grafana documentation](https://grafana.com/docs/grafana/latest/setup-grafana/installation/docker/)
 
 > AI was used to make a draft of this README, then heavily rewritten by me, and finally corrected by AI !
